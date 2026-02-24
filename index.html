@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tower Bloxx Vibe</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="menu-screen" class="screen active">
+        <h1>Tower Bloxx Vibe</h1>
+        <p class="subtitle">Ностальгичная аркада: ставь этажи и бей рекорд!</p>
+        <div class="menu-buttons">
+          <button id="start-btn" class="btn primary">Старт</button>
+          <button id="records-btn" class="btn">Рекорд</button>
+          <button id="exit-btn" class="btn danger">Выход</button>
+        </div>
+        <p class="hint">Управление: клик / тап по экрану, чтобы сбросить этаж.</p>
+      </section>
+
+      <section id="game-screen" class="screen">
+        <header class="hud">
+          <div>Очки: <span id="score">0</span></div>
+          <div>Рекорд: <span id="best-score">0</span></div>
+          <button id="pause-btn" class="btn small">Пауза</button>
+        </header>
+        <canvas id="game-canvas" width="420" height="680" aria-label="Игровое поле"></canvas>
+        <p class="hint">Кликни по полю, чтобы отпустить этаж.</p>
+      </section>
+
+      <section id="pause-screen" class="screen overlay">
+        <h2>Пауза</h2>
+        <div class="menu-buttons">
+          <button id="resume-btn" class="btn primary">Продолжить</button>
+          <button id="pause-menu-btn" class="btn">В главное меню</button>
+        </div>
+      </section>
+
+      <section id="records-screen" class="screen overlay">
+        <h2>Рекорд</h2>
+        <p>Лучший результат: <span id="record-value">0</span></p>
+        <div class="menu-buttons">
+          <button id="back-from-records" class="btn primary">Назад</button>
+        </div>
+      </section>
+
+      <section id="game-over-screen" class="screen overlay">
+        <h2>Игра окончена</h2>
+        <p>Ты набрал: <span id="final-score">0</span> очков</p>
+        <div class="menu-buttons">
+          <button id="restart-btn" class="btn primary">Играть снова</button>
+          <button id="gameover-menu-btn" class="btn">В меню</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
